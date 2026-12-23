@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "starlit",
+	"version": "${version}",
+	"name": "Starlit Realm",
+	"description": "Enter the realm basked in the stars; Cure the realm of its blight; Prove your worthy of the realms refuge. ",
+	"authors": [
+		"NikozMusic"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/starlit/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.zmods.starlit.StarlitRealm"
+		],
+		"client": [
+			"net.zmods.starlit.client.StarlitRealmClient"
+		],
+		"fabric-datagen": [
+			"net.zmods.starlit.client.StarlitRealmDataGenerator"
+		]
+	},
+	"mixins": [
+		"starlit.mixins.json",
+		{
+			"config": "starlit.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
