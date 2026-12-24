@@ -1,8 +1,7 @@
 package net.zmods.starlit;
 
 import net.fabricmc.api.ModInitializer;
-
-import net.minecraft.util.Identifier;
+import net.zmods.starlit.block.GenericBlocks;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -13,6 +12,7 @@ public class StarlitRealm implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		LOGGER.info("Starlit Initialized");
+		GenericBlocks.registerBlocks();
 	}
 
 }
